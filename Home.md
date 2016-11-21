@@ -8,7 +8,7 @@ We require a tight rectangle covering all of the person visible in that video fr
 
 For example:
 ### Good:
-![](images/good_1.png)
+![](/images/good_1.png)
 ![](images/good_2.png)
 ### Bad:
 ![](images/bad_1.png)
