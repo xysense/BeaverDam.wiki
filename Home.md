@@ -24,7 +24,7 @@ For example:
 
 ## Keyboard Shortcuts
 
-`a` step back 1 frame
-`b` step forward 1 frame
-`space` play/pause
-`d` delete selected rectangle
+- `a` step back 1 frame
+- `b` step forward 1 frame
+- `space` play/pause
+- `d` delete selected rectangle
