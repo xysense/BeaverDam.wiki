@@ -3,11 +3,12 @@ Welcome to our Video Mapping Tool.
 Your task is to accurately draw rectangles around people in each video. We need this so that we can train a computer to understand people's location indoors from a fisheye lenses.
 
 ## Instructions
-1. We need you to draw an accurate box around each person you see in video
+1. We need you to draw an accurate box around each person you see in the video
 2. We recommend you draw *one* person at a time from each video end to end and then rewind to the start for the next person
-3. You can skip ahead frames (hold down 's') if the person does not move, or if the rectangle accurately follows the person's path. 
+3. Best way to do this is frame by frame - hit 's' to move to the next frame
+4. You can skip frames when a person does not move. You will see a dotted line around that person.
 4. If you don't see any people in the video for that frame then don't draw any rectangles
-5. If the person disappears then delete the rectangle that represented that person
+5. If the person disappears then delete the rectangle that represented that person (press 'd', or 'delete' with the box selected)
 
 
 ## How accurate do you need to be?
@@ -25,6 +26,6 @@ For example:
 ## Keyboard Shortcuts
 
 - `a` step back 1 frame
-- `b` step forward 1 frame
+- `s` step forward 1 frame
 - `space` play/pause
-- `d` delete selected rectangle
+- `d` or 'delete' to delete selected rectangle
