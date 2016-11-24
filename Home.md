@@ -5,7 +5,7 @@ Your task is to accurately draw rectangles around people in each video. We need 
 ## Instructions
 1. We need you to draw an accurate box around each person you see in the video
 2. We recommend you draw *one* person at a time from each video end to end and then rewind to the start for the next person
-3. Best way to do this is frame by frame - hit 's' to move to the next frame
+3. Best way to do this is frame by frame - hit 's' to move to the next frame and 'a' to move backwards 1 frame
 4. You can skip frames when a person does not move. You will see a dotted line around that person.
 4. If you don't see any people in the video for that frame then don't draw any rectangles
 5. If the person disappears then delete the rectangle that represented that person (press 'd', or 'delete' with the box selected)
